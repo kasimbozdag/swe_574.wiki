@@ -12,3 +12,4 @@
 
 ### Meetings
 * [Meeting 1](https://github.com/kasimbozdag/swe_574/wiki/Meeting-1)
+* Time Management
