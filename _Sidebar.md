@@ -11,4 +11,4 @@
 * [Web Annotation Data Model](https://github.com/kasimbozdag/swe_574/wiki/Web-Annotation-Data-Model)
 
 ### Meetings
-* Meeting 1 (23.09.2019)
+* [Meeting 1](https://github.com/kasimbozdag/swe_574/wiki/Meeting-1)
