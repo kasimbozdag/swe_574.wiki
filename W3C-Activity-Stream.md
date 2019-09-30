@@ -1,6 +1,8 @@
 W3C Activity Stream
 
 **Abstract**
+
+
 this specification model is used to describe certain and completed activity using the JSON format.
 it's used with vocabularies that specifies the structure of certain activities.
 
