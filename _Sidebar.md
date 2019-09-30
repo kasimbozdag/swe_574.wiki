@@ -6,4 +6,6 @@
 
 ### Research
 * Git
-* Wikidata
+* [About Wikidata](https://github.com/kasimbozdag/swe_574/wiki/About-Wikidata)
+* [W3C Activity Stream](https://github.com/kasimbozdag/swe_574/wiki/W3C-Activity-Stream)
+* [Web Annotation Data Model](https://github.com/kasimbozdag/swe_574/wiki/Web-Annotation-Data-Model)
