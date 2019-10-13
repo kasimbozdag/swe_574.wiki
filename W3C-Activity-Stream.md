@@ -26,4 +26,13 @@ this also includes constructing of activity's natural language. Associating acti
 * Formalizing the namespace of the base vocabulary of object types and activity types
 * Extensibility framework for other types and properties
 * Compatibility with JSON-LD
-   
+
+
+### Sequence Diagrams
+
+
+   ![Basic Sequence Diagram (4)-1](https://user-images.githubusercontent.com/26122094/66722647-0eb75600-ee19-11e9-8445-c4cd26a365a7.jpg)
+
+
+
+![Basic Sequence Diagram (3)-1](https://user-images.githubusercontent.com/26122094/66722653-21318f80-ee19-11e9-82ed-fbf853df6fd1.jpg)
