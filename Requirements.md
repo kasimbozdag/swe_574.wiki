@@ -23,4 +23,4 @@
 * 2.4 The system shall create an activity when a learning path has become unavailable
 * 2.5 The system shall create an activity when users follow users
 * 2.5 The system shall create an activity when users follow learning paths
-3. The system shall generate recommendations based on tags, users past courses taken, the people users follow, the learning paths user follows
+3. The system shall generate recommendations based on tags, users past courses taken, the people users follow, the learning paths user follows and the annotation the user made and other user made
