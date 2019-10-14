@@ -1,6 +1,6 @@
 ### Project
 * Project Description
-* Requirements
+* [Requirements](https://github.com/kasimbozdag/swe_574/wiki/Requirements)
 * Mock-ups
 * Project Plan
 
