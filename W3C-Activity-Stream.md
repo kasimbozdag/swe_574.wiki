@@ -36,43 +36,48 @@ JSON-LD uses the special @context property to define the processing context. The
 
 **Context with a string**
 
-```{```
-  ```"@context": "https://www.w3.org/ns/activitystreams",```
-  ```"summary": "A note",```
-  ```"type": "Note",```
-  ```"content": "My dog has fleas."```
-```}```
-
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "A note",
+  "type": "Note",
+  "content": "My dog has fleas."
+}
+```
 **Context with an object**
 
-`{`
-  `"@context": {`
-     `"@vocab": "https://www.w3.org/ns/activitystreams",`
-     `"ext": "https://canine-extension.example/terms/",`
-     `"@language": "en"`
-  `},`
-  `"summary": "A note",`
-  `"type": "Note",`
-  `"content": "My dog has fleas.",`
-  `"ext:nose": 0,`
-  `"ext:smell": "terrible"`
-`}`
+```
+{
+  "@context": {
+     "@vocab": "https://www.w3.org/ns/activitystreams",
+     "ext": "https://canine-extension.example/terms/",
+     "@language": "en"
+  },
+  "summary": "A note",
+  "type": "Note",
+  "content": "My dog has fleas.",
+  "ext:nose": 0,
+  "ext:smell": "terrible"
+}
+```
 
 
 **Context with an array**
 
-`{`
-  `"@context": [`
-     `"https://www.w3.org/ns/activitystreams",`
-     `{`
-      `"css": "http://www.w3.org/ns/oa#styledBy"`
-     `}`
-  `],`
-  `"summary": "A note",`
-  `"type": "Note",`
-  `"content": "My dog has fleas.",`
-  `"css": "http://www.csszengarden.com/217/217.css?v=8may2013"`
-`}`
+```
+{
+  "@context": [
+     "https://www.w3.org/ns/activitystreams",
+     {
+      "css": "http://www.w3.org/ns/oa#styledBy"
+     }
+  ],
+  "summary": "A note",
+  "type": "Note",
+  "content": "My dog has fleas.",
+  "css": "http://www.csszengarden.com/217/217.css?v=8may2013"
+}
+```
 
 
 **Example of various types of activity representation**
@@ -80,13 +85,15 @@ JSON-LD uses the special @context property to define the processing context. The
  Figure below Expresses the statement 'http://www.test.example/martin' created 'http://example.org/foo.jpg'. No additional detail is given.
 
 
-`{`
-  `"@context": "https://www.w3.org/ns/activitystreams",`
-  `"summary": "Martin created an image",`
-  `"type": "Create",`
-  `"actor": "http://www.test.example/martin",`
-  `"object": "http://example.org/foo.jpg"`
-`}`
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Martin created an image",
+  "type": "Create",
+  "actor": "http://www.test.example/martin",
+  "object": "http://example.org/foo.jpg"
+}
+```
 
 
 **Basic activity with some additional detail**
