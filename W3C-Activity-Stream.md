@@ -76,7 +76,8 @@ JSON-LD uses the special @context property to define the processing context. The
 
 
 **Example of various types of activity representation**
-*Minimal Activity: Figure 4 Expresses the statement 'http://www.test.example/martin' created 'http://example.org/foo.jpg'. No additional detail is given.
+*Minimal Activity:**
+ Figure below Expresses the statement 'http://www.test.example/martin' created 'http://example.org/foo.jpg'. No additional detail is given.
 
 
 `{`
@@ -85,6 +86,40 @@ JSON-LD uses the special @context property to define the processing context. The
   `"type": "Create",`
   `"actor": "http://www.test.example/martin",`
   `"object": "http://example.org/foo.jpg"`
+`}`
+
+
+**Basic activity with some additional detail**
+
+*Figure below Expresses the statement "Martin Smith added an article to the blog 'Martin's Blog' at 3:04 PM UTC on February 10, 2015." Some additional details about the article, actor and target blog are given using properties defined by the Activity Streams 2.0 Vocabulary.
+
+`{`
+  `"@context": "https://www.w3.org/ns/activitystreams",`
+  `"summary": "Martin added an article to his blog",`
+  `"type": "Add",`
+  `"published": "2015-02-10T15:04:55Z",`
+  `"actor": {`
+   `"type": "Person",`
+   `"id": "http://www.test.example/martin",`
+   `"name": "Martin Smith",`
+   `"url": "http://example.org/martin",`
+   `"image": {`
+     `"type": "Link",`
+     `"href": "http://example.org/martin/image.jpg",`
+     `"mediaType": "image/jpeg"`
+   `}`
+  `},`
+  `"object" : {`
+   `"id": "http://www.test.example/blog/abc123/xyz",`
+   `"type": "Article",`
+   `"url": "http://example.org/blog/2011/02/entry",`
+   `"name": "Why I love Activity Streams"`
+  `},`
+  `"target" : {`
+   `"id": "http://example.org/blog/",`
+   `"type": "OrderedCollection",`
+   `"name": "Martin's Blog"`
+  `}`
 `}`
 
 ### Sequence Diagrams
