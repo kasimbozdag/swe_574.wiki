@@ -123,8 +123,6 @@ JSON-LD uses the special @context property to define the processing context. The
    "name": "Martin's Blog"
   }
 }
-```
-```ruby
 
 ### Sequence Diagrams
 
