@@ -26,12 +26,12 @@ this also includes constructing of activity's natural language. Associating acti
 * Formalizing the namespace of the base vocabulary of object types and activity types
 * Extensibility framework for other types and properties
 * Compatibility with JSON-LD
-2.1 JSON-LD
+**JSON-LD**
 The serialized JSON form of an Activity Streams 2.0 document must be consistent with what would be produced by the standard JSON-LD 1.0 Processing Algorithms and API [JSON-LD-API] Compaction Algorithm using, at least, the normative JSON-LD @context definition provided here. Implementations may augment the provided @context with additional @context definitions but must not override or change the normative context. Implementations may also use additional properties and values not defined in the JSON-LD @context with the understanding that any such properties will likely be unsupported and ignored by consuming implementations that use the standard JSON-LD algorithms. See the Extensibility section for more information on handling extensions within Activity Streams 2.0 documents.
 
 JSON-LD uses the special @context property to define the processing context. The value of the @context property is defined by the [JSON-LD] specification. Implementations producing Activity Streams 2.0 documents should include a @context property with a value that includes a reference to the normative Activity Streams 2.0 JSON-LD @context definition using the URL " https://www.w3.org/ns/activitystreams". Implementations may use the alternative URL " http://www.w3.org/ns/activitystreams" instead. This can be done using a string, object, or array.
 
-**Context with a string
+**Context with a string**
 {
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "A note",
