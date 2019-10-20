@@ -93,7 +93,7 @@ JSON-LD uses the special @context property to define the processing context. The
 
 *Figure below Expresses the statement "Martin Smith added an article to the blog 'Martin's Blog' at 3:04 PM UTC on February 10, 2015." Some additional details about the article, actor and target blog are given using properties defined by the Activity Streams 2.0 Vocabulary.
 ```
-``ruby
+
 {
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Martin added an article to his blog",
@@ -122,7 +122,7 @@ JSON-LD uses the special @context property to define the processing context. The
    "name": "Martin's Blog"
   }
 }
-``
+```
 
 ### Sequence Diagrams
 
