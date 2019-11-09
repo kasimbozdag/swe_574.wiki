@@ -16,6 +16,7 @@
 ### Time Management
 * [Week 1](https://github.com/kasimbozdag/swe_574/wiki/Week-1)
 * [Week 6](https://github.com/kasimbozdag/swe_574/wiki/Week-6)
+* [Week 7](https://github.com/kasimbozdag/swe_574/wiki/Week-7)
 
 
 ### Weekly Report
