@@ -6,3 +6,4 @@
 | Mahmoud Aoata  |node.js integration with realtime database in firebase   | backend |   4h |
 | Mahmoud Aoata  |pushing activity stream data to nosql database in firebase   | backend |   4h  |
 | Emre Yapar  |Newsfeed page - Frontend and Backend   | backend |   3h  |
+| Firat Atalay | Web Annotation creation extension | Backend | 3h |
