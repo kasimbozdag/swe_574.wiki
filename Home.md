@@ -10,4 +10,4 @@
 * Firat Atalay - 2016719150
 * Mahmud ...
 ### 2019 Fall
-##Instructor: Suzan Uskudarlı
+## Instructor: Suzan Uskudarlı
