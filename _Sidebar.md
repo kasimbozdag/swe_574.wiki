@@ -3,6 +3,7 @@
 * [Requirements](https://github.com/kasimbozdag/swe_574/wiki/Requirements)
 * Mock-ups
 * Project Plan
+* [Recommendation System](https://github.com/kasimbozdag/swe_574/wiki/Recommendation-system)
 
 ### Research
 * Git
