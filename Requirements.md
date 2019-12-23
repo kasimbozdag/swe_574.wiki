@@ -5,7 +5,7 @@
 * **Topic:** Collection of related courses.
 * **Teacher:** A user that is the creator of a specific course.
 * **Learner:** A user that enrolled in a course.
-* **Course:** Consists of a course title, course description, course image, sections, and labels.
+* **Course:** Consists of a course title, course description, course image and sections.
 * **Section:** Distinct part of the course, resources, and learning paths are under sections.
 * R**esources:** Any downloadable external material or link that can be used in that section (pdf, scripts, photos, etc.)
 * **Lecture:** Contains image(s), video(s) and text content.
@@ -88,8 +88,8 @@
 * 2.8. Users shall be able to create a Glossary for a course from keyword-API matchings
 * 2.9. Users shall be able to see a quiz when the quiz is started.
 * 2.10. Users shall be able to restart the quiz.
-* 2.11. Users shall be able to search keywords from topics, courses or labels.
-* 2.12. Users shall be able to browse and explore any course through topics, labels and search results.
+* 2.11. Users shall be able to search keywords from topics or courses.
+* 2.12. Users shall be able to browse and explore any course through topics and search results.
 * 2.13. Users shall be able to follow any course that they are interested in.
 * 2.14. Users shall be able to take on a section of any course.
 * 2.15. Users shall be able to see the results of the quizzes that they took.
@@ -105,7 +105,6 @@
 3. Course Requirements
 
 * 3.1. A course must have a title and topic.
-* 3.2. A course may have a label.
 * 3.3. A course must have an image.
 * 3.4. A course must be visible by users if it is published.
 * 3.5. A course must have at least one section and this Section must have a Lecture or Quiz if it is published.
