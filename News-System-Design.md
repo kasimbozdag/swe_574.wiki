@@ -14,6 +14,7 @@ Signals framework works as a middle man between the database and Django. When a 
 
 <img width="684" alt="Screen Shot 2019-12-23 at 13 48 58" src="https://user-images.githubusercontent.com/26122094/71353876-5e3d9f00-258b-11ea-9ed4-12991e98c4a3.png">
 
+This model is created to make the activity streams easier to display on the front end.Also with the help of this model, we can verify if the activity stream json-ld is up to standards and will the website be able to use this json-ld.The validation is done by comparing json-ld fields to the models fields. If any is missing, than the json-ld is not in the correct format.
 
 
 
