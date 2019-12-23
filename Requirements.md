@@ -17,11 +17,13 @@
 # New Requirements
 ## User Requirements
 
-1. User shall be able to annotate the contents of the webpage
-* 1.1. User shall be able to annotate the text in the webpage
-    * 1.1.1 User shall be able to annotate text using CSS selector
-    * 1.1.2 User shall be able to annotate text using Xpath selector
-    * 1.1.3 User shall be able to annotate text using a specific word
+1. User shall be able to annotate the contents of the webpage anonymously or personally
+* 1.1. User shall be able to annotate the text in the webpage anonymously or personally
+    * 1.1.1 User shall be able to annotate text using CSS selector anonymously or personally
+    * 1.1.2 User shall be able to annotate text using Xpath selector anonymously or personally
+    * 1.1.3 User shall be able to annotate text using a specific word anonymously or personally
+    * 1.1.4 User shall be able to delete personal annotation.
+    * 1.1.5 User shall not see other people's personal annotations.
 * 1.2. User shall be able to annotate the images
     * 1.2.1 User shall be able to annotate an image as a whole
     * 1.2.2 User shall be able to annotate a part of an image
