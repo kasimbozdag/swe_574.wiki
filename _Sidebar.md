@@ -5,6 +5,8 @@
 * Project Plan
 * [Recommendation System](https://github.com/kasimbozdag/swe_574/wiki/Recommendation-system)
 * [User's Guide](https://github.com/kasimbozdag/swe_574/wiki/User's-Guide)
+* [ER Diagrams](https://github.com/kasimbozdag/swe_574/wiki/ER-Diagram)
+
 
 
 ### Research
