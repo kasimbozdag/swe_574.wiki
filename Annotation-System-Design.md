@@ -7,7 +7,7 @@ This extension only creates annotations and sends them to annotation server. Ann
 ![](https://eksiup.com/images/42/56/tk313961dxyr.png)
 
 ### Annotation Reader Chrome Extension
-
+Annotation reader extension is responsible only for retrieving annotations and showing them on the page. This is achieved by similar process of annotation creation extension. Here we instead have "highlight.js" file and we interact with it again by "eventScript.js" file. After login, a token is received and stored in local storage. We make our get annotation request to "eventScript.js" file and our request directly pushed to annotation server. If we have valid token we get our personal annotations with public ones. Otherwise we get only public ones. Then from event script our annotations are transferred to "highlight.js" file. Here, we find exact annotation location with XPathSelector and exact phrase match combination, then modify the web page with span elements to cover selected text in the html file, and give css attributes them to highlight it.
 
 ![](https://eksiup.com/images/12/97/pt3139624p6h.png)
 
