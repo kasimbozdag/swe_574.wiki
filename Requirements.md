@@ -105,17 +105,17 @@
 3. Course Requirements
 
 * 3.1. A course must have a title and topic.
-* 3.3. A course must have an image.
-* 3.4. A course must be visible by users if it is published.
-* 3.5. A course must have at least one section and this Section must have a Lecture or Quiz if it is published.
-* 3.6. A course may have a glossary.
-* 3.7. A section may have resources.
-* 3.8. A course can have more than one section, resources, lecture, and quiz.
-* 3.9. A learning path is consecutive collection of lectures and quizzes. No upper limit for lectures and quizzes.
-* 3.10. Written, visual, audio material can be used in lectures and quizzes.
-* 3.11. A quiz must have at least one question.
-* 3.12. A question must have at least one answer.
-* 3.13. Quizzes should have success criteria. Criteria can be a score of that quiz or just participating in the quiz.
+* 3.2. A course must have an image.
+* 3.3. A course must be visible by users if it is published.
+* 3.4. A course must have at least one section and this Section must have a Lecture or Quiz if it is published.
+* 3.5. A course may have a glossary.
+* 3.6. A section may have resources.
+* 3.7. A course can have more than one section, resources, lecture, and quiz.
+* 3.8. A learning path is consecutive collection of lectures and quizzes. No upper limit for lectures and quizzes.
+* 3.9. Written, visual, audio material can be used in lectures and quizzes.
+* 3.10. A quiz must have at least one question.
+* 3.11. A question must have at least one answer.
+* 3.12. Quizzes should have success criteria. Criteria can be a score of that quiz or just participating in the quiz.
 4. System Requirements
 
 * 4.1. The application shall be deployed to the internet.
