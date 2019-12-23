@@ -4,7 +4,7 @@
 * Mock-ups
 * Project Plan
 * [Recommendation System](https://github.com/kasimbozdag/swe_574/wiki/Recommendation-system)
-* [Annodation System](https://github.com/kasimbozdag/swe_574/wiki/Annotation-System-Design)
+* [Annotation System](https://github.com/kasimbozdag/swe_574/wiki/Annotation-System-Design)
 * [Activity Stream System](https://github.com/kasimbozdag/swe_574/wiki/Activity-Stream-Server)
 * [User's Guide](https://github.com/kasimbozdag/swe_574/wiki/User's-Guide)
 * [ER Diagrams](https://github.com/kasimbozdag/swe_574/wiki/ER-Diagrams)
