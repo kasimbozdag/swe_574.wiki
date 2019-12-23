@@ -8,3 +8,25 @@ The main goal was to develop activity stream server in order to be integrated wi
 sequence diagram of making a POST http request by front end in order to store activity stream of a certain user:
 
 ![activityStream](https://raw.githubusercontent.com/mdo91/learningPlatform/master/Untitled%20Diagram.png)
+
+AS the sequence diagram illustrates the post request should be as following:
+
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "kasim updated muscle car to be  cars for breaking through mountains  ",
+  "type": "update",
+  "actor": "http://example/userprofile/kasim",
+  "object": "http://example.com/courseId324",
+  "published" : "2015-02-10T15:04:55Z"
+}
+```
+The following json response is retrieved as a successful insertion in fireBase:
+
+```
+{
+   "responseCode":"0",
+   "responseDescription":"Activity has been created successfully"
+}
+```
+ 
