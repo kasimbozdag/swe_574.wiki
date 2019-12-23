@@ -14,7 +14,7 @@
 * **User Profile:** Consists of user email, name, profile picture, created course list, enrolled course list.
 
 
-# New Requirements
+# Requirements
 ## User Requirements
 
 1. User shall be able to annotate the contents of the webpage anonymously or personally
@@ -62,7 +62,6 @@
 * 3.5 The system shall generate recommendations based on the annotations the user made 
 * 3.6 The system shall generate recommendations based on the annotations other user made
 
-# Requirements
 ## 1. Visitor Requirements
 
 * 1.1. Visitors shall be able to see the landing, topics, courses, signup, login pages.
