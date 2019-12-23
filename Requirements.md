@@ -27,6 +27,7 @@
 * 1.2. User shall be able to annotate the images
     * 1.2.1 User shall be able to annotate an image as a whole
     * 1.2.2 User shall be able to annotate a part of an image
+* 1.3. Annotation server shall be accessible to 3rd party applications with W3C Web Annotation Standards. 
 2. User shall be able to see the activity stream
 * 2.1 User shall be able to see activities about himself 
 * 2.2 User shall be able to see activities about the learning paths he enrolled
