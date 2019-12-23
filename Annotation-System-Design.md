@@ -12,6 +12,6 @@ Annotation reader extension is responsible only for retrieving annotations and s
 ![](https://eksiup.com/images/12/97/pt3139624p6h.png)
 
 ### Annotation Server
-
+Annotation server is responsible for three actions: registering users, listing annotations, and deleting annotations. We use EJS template engine for our frontend and Express framework for our backend. BcryptJS package for encryption of user passwords and PassportJS for session management with Bearer tokens. All user, session and annotation data are stored in firebase realtime database service. 
 
 ![](https://eksiup.com/images/31/26/je3139633vpo.png)
