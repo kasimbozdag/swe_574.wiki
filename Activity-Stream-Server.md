@@ -65,3 +65,5 @@ The following JSON response corresponds to what the sequence diagram illustrates
 }
 ```
  
+Activity Stream server is designed in a flexible way to retrieve all activities based on single or multiple parameters will sending a get request with different parameters, for example, Ocial website has a section for each user for showing recent activities, that section would require activity stream server to enable front end to retrieve activities based on 'actor', 'object' and 'published' parameters so the system design would be as following for getting the activity that corresponds to those parameters:
+![sequenceDiagram 2](https://raw.githubusercontent.com/mdo91/learningPlatform/master/SequenceDiagram.png) 
