@@ -68,3 +68,18 @@ The following JSON response corresponds to what the sequence diagram illustrates
 Activity Stream server is designed in a flexible way to retrieve all activities based on single or multiple parameters by sending a get request with different parameters, for example, Ocial website has a section for each user for showing recent activities, that section would require activity stream server to enable front end to retrieve activities based on 'actor', 'object' and 'published' parameters so the system design would be as following for getting the activity that corresponds to those parameters:
 
 ![sequenceDiagram 2](https://raw.githubusercontent.com/mdo91/learningPlatform/master/SequenceDiagram.png) 
+
+The get http request that corresponds to the above sequence diagram would be as following "http://18.220.59.96:3000/getAllActivities?object=http://ec2-18-220-59-96.us-east-2.compute.amazonaws.com:8002/emre&actor=http://ec2-18-220-59-96.us-east-2.compute.amazonaws.com:8002/kasim/&published=2019-12-16T17:30:14Z" ,  the response from the activity stream server would be as Json response below: 
+
+```
+{
+   "-LwEkeqKkdog9hqPcixG": {
+        "@context": "https://www.w3.org/ns/activitystreams",
+        "actor": "http://ec2-18-220-59-96.us-east-2.compute.amazonaws.com:8002/kasim/",
+        "object": "http://ec2-18-220-59-96.us-east-2.compute.amazonaws.com:8002/emre",
+        "published": "2019-12-16T17:30:14Z",
+        "summary": "kasim has followed you",
+        "type": "follow"
+    }
+}
+```
