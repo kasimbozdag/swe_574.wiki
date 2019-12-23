@@ -5,6 +5,6 @@ The main goal was to develop activity stream server in order to be integrated wi
 
 ## system design of activity stream server:
 
-### sequence diagram of making a POST http request by front end in order to store activity stream of a certain user:
+sequence diagram of making a POST http request by front end in order to store activity stream of a certain user:
 
 ![activityStream](https://raw.githubusercontent.com/mdo91/learningPlatform/master/Untitled%20Diagram.png)
