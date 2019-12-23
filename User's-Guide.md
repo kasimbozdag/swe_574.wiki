@@ -241,3 +241,9 @@
 
 * In change password page you can change your password by entering your old one and new one.
 
+# Annotation Tool
+## Register User
+* You can register to annotation system by going to happy-annotation-server.herokuapp.com and click register button on the page.
+
+![](https://eksiup.com/images/48/56/vj3139697a26.png)
+
