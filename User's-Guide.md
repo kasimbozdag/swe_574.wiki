@@ -270,5 +270,24 @@
 ![](https://eksiup.com/images/62/35/e9313974pw46.png)
 
 * Then you will see your list of annotations with your message (the note you entered) and exact phrase you selected.
+* Here if you want to delete your annotation, just click on delete button and it will be deleted.
+* You can also click on the link and go the annotated page. To see your annotation on the page go to "Render your annotations" section.
 
 ![](https://eksiup.com/images/35/75/p331397625j4.png)
+
+## Render your annotations
+* Go to annotation reader extension and login with your username (your email) and password. A welcome popup will appear.
+
+![](https://eksiup.com/images/80/24/hn313977jzid.png)
+
+* Click on checkbox "Get public annotations" to get public annotations
+
+![](https://eksiup.com/images/87/34/av313978hr5i.png)
+
+* Then click on "Get Annotations" button to highlight annotated text on the page.
+
+![](https://eksiup.com/images/89/93/ez313979856k.png)
+
+* Here if you uncheck "Get public annotations" and click on "Get Annotations" button again, you will get only your public annotations
+
+![](https://eksiup.com/images/58/52/3f313980uxso.png)
