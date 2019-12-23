@@ -69,7 +69,8 @@ Activity Stream server is designed in a flexible way to retrieve all activities 
 
 ![sequenceDiagram 2](https://raw.githubusercontent.com/mdo91/learningPlatform/master/SequenceDiagram.png) 
 
-The get http request that corresponds to the above sequence diagram would be as following "http://18.220.59.96:3000/getAllActivities?object=http://ec2-18-220-59-96.us-east-2.compute.amazonaws.com:8002/emre&actor=http://ec2-18-220-59-96.us-east-2.compute.amazonaws.com:8002/kasim/&published=2019-12-16T17:30:14Z" ,  the response from the activity stream server would be as Json response below: 
+The get http request that corresponds to the above sequence diagram would be as following: "http://18.220.59.96:3000/getAllActivities?object=http://ec2-18-220-59-96.us-east-2.compute.amazonaws.com:8002/emre&actor=http://ec2-18-220-59-96.us-east-2.compute.amazonaws.com:8002/kasim/&published=2019-12-16T17:30:14Z".
+The response from the activity stream server would be as Json response below: 
 
 ```
 {
