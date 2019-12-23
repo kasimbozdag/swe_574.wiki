@@ -88,7 +88,7 @@
 * Every **Section** must have at least a **Lecture** or **Quiz**.
 * Every **Quiz** must have at least a **Question**.
 * Every **Question** must have at least an **Answer**.
-* Glossaries, Labels and Resources are optional.
+* Glossaries and Resources are optional.
 ![](https://github.com/onurasiliskender/ocial/blob/master/images/ocial%20hierarchy.png?raw=true)
 
 ![](https://github.com/onurasiliskender/ocial/blob/master/images/ocial_user_guideline/new_course/ocial_new_course_1.png?raw=true)
